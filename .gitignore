@@ -1,0 +1,20 @@
+﻿# Build folders & binaries
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.exe
+*.obj
+*.ilk
+*.pdb
+*.tlog
+*.lastbuildstate
+*.idb
+*.ipdb
+*.iobj
+
+# Visual Studio temporary files
+.vs/
+*.user
+*.suo
+*.aps
